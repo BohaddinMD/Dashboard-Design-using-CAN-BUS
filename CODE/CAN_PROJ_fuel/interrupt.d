@@ -1,0 +1,9 @@
+interrupt.o: interrupt.c
+interrupt.o: types.h
+interrupt.o: delay.h
+interrupt.o: types.h
+interrupt.o: lcd.h
+interrupt.o: types.h
+interrupt.o: interrupt.h
+interrupt.o: types.h
+interrupt.o: C:\KeilARM\ARM\INC\Philips\LPC214X.h

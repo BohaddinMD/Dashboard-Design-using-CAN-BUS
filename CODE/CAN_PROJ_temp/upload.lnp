@@ -1,0 +1,4 @@
+--cpu ARM7TDMI "startup.o" "main.o" "gpio.o" "adc.o" "convert.o" "lcd.o" "delay.o" "data.o" "interrupt.o" "can.o" --strict --scatter "upload.sct" 
+--autoat --summary_stderr --info summarysizes --map --xref --callgraph --symbols 
+--info sizes --info totals --info unused --info veneers 
+ --list ".\upload.map" -o "upload.axf"

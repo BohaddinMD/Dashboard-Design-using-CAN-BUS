@@ -1,0 +1,14 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Project:</h2>
+E:\v22he9k2\FINAL_CODE\CAN_PROJ_fuel\PROJECT_K2.uvproj
+Project File Date:  09/08/2023
+
+<h2>Output:</h2>
+Build target 'Target 1'
+linking...
+Program Size: Code=6488 RO-data=32 RW-data=20 ZI-data=1292  
+FromELF: creating hex file...
+"upload.axf" - 0 Error(s), 0 Warning(s).

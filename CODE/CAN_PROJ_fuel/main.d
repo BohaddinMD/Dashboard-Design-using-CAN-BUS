@@ -1,0 +1,16 @@
+main.o: main.c
+main.o: C:\KeilARM\ARM\INC\Philips\LPC21xx.h
+main.o: types.h
+main.o: adc.h
+main.o: types.h
+main.o: delay.h
+main.o: types.h
+main.o: lcd.h
+main.o: types.h
+main.o: gpio.h
+main.o: types.h
+main.o: can.h
+main.o: convert.h
+main.o: types.h
+main.o: interrupt.h
+main.o: types.h

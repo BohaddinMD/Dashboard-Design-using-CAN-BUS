@@ -1,0 +1,12 @@
+data.o: data.c
+data.o: lcd.h
+data.o: types.h
+data.o: adc.h
+data.o: types.h
+data.o: delay.h
+data.o: types.h
+data.o: gpio.h
+data.o: types.h
+data.o: can.h
+data.o: convert.h
+data.o: types.h

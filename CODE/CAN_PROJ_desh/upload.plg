@@ -1,0 +1,20 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Project:</h2>
+E:\v22he9k2\FINAL_CODE\CAN_PROJ_desh\PROJECT_K2.uvproj
+Project File Date:  09/08/2023
+
+<h2>Output:</h2>
+Build target 'Target 1'
+compiling can.c...
+linking...
+Program Size: Code=11364 RO-data=32 RW-data=24 ZI-data=1312  
+FromELF: creating hex file...
+"upload.axf" - 0 Error(s), 0 Warning(s).
+Build target 'Target 1'
+linking...
+Program Size: Code=11364 RO-data=32 RW-data=24 ZI-data=1312  
+FromELF: creating hex file...
+"upload.axf" - 0 Error(s), 0 Warning(s).
